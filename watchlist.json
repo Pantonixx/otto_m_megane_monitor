@@ -2,6 +2,6 @@
   {
     "name": "Megane RS RB7 Otto",
     "url": "https://otto-models.com/en/club/december-2026/1481-renault-megane-rs-rb7-black-etoile-gne-2012-ot1328.html",
-    "out_of_stock_regex": "out of stock|sold out|OutOfStock"
+    "in_stock_regex": "\"availability\"\\s*:\\s*\"https?://schema\\.org/(InStock|LimitedAvailability|PreOrder)\""
   }
 ]
