@@ -1,0 +1,30 @@
+name: catalog
+on:
+  schedule:
+    - cron: "3-59/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: catalog
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Check catalog pages
+        run: python3 catalog.py
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      - name: Save state
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add catalog_state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "update catalog state"
+            git pull --rebase
+            git push
+          fi
