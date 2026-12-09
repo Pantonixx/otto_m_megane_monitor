@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Back in Stock page",
+    "url": "https://otto-models.com/en/shop/back-in-stock",
+    "allow_empty": true
+  },
+  {
+    "name": "Home - featured club products",
+    "url": "https://otto-models.com/en/",
+    "start": "id=\"featured-club-products\"",
+    "end": "id=\"featured-"
+  }
+]
