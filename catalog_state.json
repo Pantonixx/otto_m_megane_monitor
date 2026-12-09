@@ -1,0 +1,60 @@
+{
+  "https://otto-models.com/en/shop/back-in-stock": {
+    "problems": 0,
+    "notified": false,
+    "products": {}
+  },
+  "https://otto-models.com/en/": {
+    "problems": 0,
+    "notified": false,
+    "products": {
+      "1480": {
+        "name": "?",
+        "price": "79.90 €",
+        "flags": [
+          "New"
+        ],
+        "buyable": true,
+        "url": "https://otto-models.com/en/club/december-2026/1480-seat-cordoba-evo-2-wrc-safari-rally-kenya-2000-ot1256.html"
+      },
+      "1478": {
+        "name": "?",
+        "price": "69.90 €",
+        "flags": [
+          "New"
+        ],
+        "buyable": true,
+        "url": "https://otto-models.com/en/club/december-2026/1478-nissan-sunny-gti-r-red-aj4-1991-ot1304.html"
+      },
+      "1479": {
+        "name": "?",
+        "price": "69.90 €",
+        "flags": [
+          "New"
+        ],
+        "buyable": true,
+        "url": "https://otto-models.com/en/club/december-2026/1479-peugeot-505-break-4x4-dangel-gris-cendre-met-1990-ot1289.html"
+      },
+      "1481": {
+        "name": "?",
+        "price": "69.90 €",
+        "flags": [
+          "New",
+          "Out-of-Stock"
+        ],
+        "buyable": false,
+        "url": "https://otto-models.com/en/club/december-2026/1481-renault-megane-rs-rb7-black-etoile-gne-2012-ot1328.html"
+      },
+      "1477": {
+        "name": "?",
+        "price": "69.90 €",
+        "flags": [
+          "New",
+          "Out-of-Stock"
+        ],
+        "buyable": false,
+        "url": "https://otto-models.com/en/club/december-2026/1477-bmw-m3-e90-crt-frozen-polar-silver-2011-ot1285.html"
+      }
+    }
+  }
+}
