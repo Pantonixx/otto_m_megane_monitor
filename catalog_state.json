@@ -12,30 +12,27 @@
         "name": "?",
         "price": "69.90 €",
         "flags": [
-          "New",
-          "Out-of-Stock"
+          "New"
         ],
-        "buyable": false,
+        "buyable": true,
         "url": "https://otto-models.com/en/club/december-2026/1478-nissan-sunny-gti-r-red-aj4-1991-ot1304.html"
       },
       "1479": {
         "name": "?",
         "price": "69.90 €",
         "flags": [
-          "New",
-          "Out-of-Stock"
+          "New"
         ],
-        "buyable": false,
+        "buyable": true,
         "url": "https://otto-models.com/en/club/december-2026/1479-peugeot-505-break-4x4-dangel-gris-cendre-met-1990-ot1289.html"
       },
       "1480": {
         "name": "?",
         "price": "79.90 €",
         "flags": [
-          "New",
-          "Out-of-Stock"
+          "New"
         ],
-        "buyable": false,
+        "buyable": true,
         "url": "https://otto-models.com/en/club/december-2026/1480-seat-cordoba-evo-2-wrc-safari-rally-kenya-2000-ot1256.html"
       }
     }
