@@ -1,12 +1,12 @@
 {
   "https://otto-models.com/en/shop/back-in-stock": {
-    "problems": 2,
-    "notified": false,
+    "problems": 3,
+    "notified": true,
     "products": {}
   },
   "https://otto-models.com/en/": {
-    "problems": 2,
-    "notified": false,
+    "problems": 3,
+    "notified": true,
     "products": {
       "1478": {
         "name": "?",
