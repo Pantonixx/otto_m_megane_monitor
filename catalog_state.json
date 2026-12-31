@@ -39,9 +39,10 @@
         "name": "?",
         "price": "79.90 €",
         "flags": [
-          "New"
+          "New",
+          "Out-of-Stock"
         ],
-        "buyable": true,
+        "buyable": false,
         "url": "https://otto-models.com/en/club/january-2027/1493-citroen-saxo-kit-car-rallye-alsace-vosges-1999-ot1301.html"
       },
       "1494": {
