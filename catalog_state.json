@@ -30,18 +30,20 @@
         "name": "?",
         "price": "69.90 €",
         "flags": [
-          "New"
+          "New",
+          "Out-of-Stock"
         ],
-        "buyable": true,
+        "buyable": false,
         "url": "https://otto-models.com/en/club/january-2027/1492-renault-express-assistance-1985-ot1360.html"
       },
       "1494": {
         "name": "?",
         "price": "69.90 €",
         "flags": [
-          "New"
+          "New",
+          "Out-of-Stock"
         ],
-        "buyable": true,
+        "buyable": false,
         "url": "https://otto-models.com/en/club/january-2027/1494-alpina-b12-5-0-sapphire-blue-metallic-alpina-blue-1989-ot1311.html"
       },
       "1493": {
